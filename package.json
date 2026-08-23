@@ -1,0 +1,6 @@
+{
+  "name": "node-log-dashboard-parser",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/analyzer.js"
+}
